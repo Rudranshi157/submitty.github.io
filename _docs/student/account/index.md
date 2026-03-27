@@ -65,3 +65,17 @@ and your [profile photo](/student/account/photo).
 
 
 
+### Install Submitty as an App (Progressive Web App)
+
+Submitty supports Progressive Web App (PWA) functionality, allowing you to install it as an application on your device for a more seamless experience.
+
+You can install Submitty by navigating to your profile page and clicking the install button available in supported browsers.
+
+#### Benefits
+- Faster and more convenient access to Submitty
+- App-like interface without needing to keep a browser tab open
+- Easier access to courses and assignments
+
+#### Future Enhancements
+- Offline access to certain features
+- Push notifications for updates and announcements
